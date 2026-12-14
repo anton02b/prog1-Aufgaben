@@ -1,35 +1,37 @@
+package week6;
+
 public class StringArrayTestDrive {
     public static void main(String[] args) {
 
         StringArray wrapper = new StringArray();
         StringArray wrapper2 = new StringArray();
 
-        // test string
+        // week6.test string
         System.out.println("string Test:");
         wrapper.set(0, "A");
         test("A", wrapper.get(0));
 
-        //test null
+        //week6.test null
         System.out.println();
         System.out.println("null Test:");
         wrapper.set(1, null);
         test(null, wrapper.get(1));
 
-        //test size
+        //week6.test size
         System.out.println();
         System.out.println("size Test:");
         wrapper.set(2, "C");
         test("C", wrapper.get(2));
         test(2, wrapper.size());
 
-        //test remove
+        //week6.test remove
         System.out.println();
         System.out.println("remove Test:");
         wrapper.remove(0);
         test(null, wrapper.get(0));
         test(1, wrapper.size());
 
-        //test add
+        //week6.test add
         System.out.println();
         System.out.println("add Test:");
 
@@ -59,7 +61,7 @@ public class StringArrayTestDrive {
 
     //Method Overloading: Compiler wählt selbst die passende Methode
 
-    //test string
+    //week6.test string
     private static void test(String expected, String actual) {
         String result = "Expected: " + expected + " - Actual: " + actual;
         if (expected == null && actual == null || expected.equals(actual)) {
@@ -68,7 +70,7 @@ public class StringArrayTestDrive {
             System.out.println("<> " + result);
         }
     }
-    //test int
+    //week6.test int
     private static void test(int expected, int actual) {
         String result = "Expected: " + expected + " - Actual: " + actual;
         if (expected == actual) {

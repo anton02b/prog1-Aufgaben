@@ -1,11 +1,11 @@
-package main;
+package week6.main;
 
 import java.util.ArrayList;
 
 // ohne import:
 // java: cannot find symbol
 //  symbol:   class ArrayList
-//  location: class main.StringArrayList
+//  location: class week6.main.StringArrayList
 // Kann die Klasse ArrayList nicht im Paket finden
 
 public class StringArrayList {

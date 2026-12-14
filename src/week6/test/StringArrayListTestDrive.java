@@ -1,6 +1,6 @@
-package test;
+package week6.test;
 
-import main.StringArrayList;
+import week6.main.StringArrayList;
 
 public class StringArrayListTestDrive {
 
