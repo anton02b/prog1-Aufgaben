@@ -11,10 +11,15 @@ public class PaymentMethodTestDrive {
         paymentMethods.add(new PayPal("Florian"));
         paymentMethods.add(new GooglePay("Alice"));
 
-        for (PaymentMethod method: paymentMethods) {
+        for (PaymentMethod method : paymentMethods) {
             System.out.println("Holder: " + method.getHolder());
             method.processPayment(100.0);
             System.out.println();
+
+            System.out.println("Holder: " + method.getHolder());
+            method.refundPayment(50.0);
+            System.out.println();
+
         }
     }
 }
