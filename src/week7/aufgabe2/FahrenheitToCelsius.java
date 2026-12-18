@@ -1,6 +1,6 @@
 package week7.aufgabe2;
 
-public class FahrenheitToCelsius extends ConversionStategy{
+public class FahrenheitToCelsius extends ConversionStrategy{
 
     @Override
     public double convert(double value){

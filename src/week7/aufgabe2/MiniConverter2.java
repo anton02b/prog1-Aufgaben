@@ -13,7 +13,7 @@ public class MiniConverter2 {
         System.out.println("Eingabe Wert:");
         double val = scanner.nextDouble();
 
-        ConversionStategy strategy = null;
+        ConversionStrategy strategy = null;
         String targetUnit = "";
 
         if (unit.equals("C")) {

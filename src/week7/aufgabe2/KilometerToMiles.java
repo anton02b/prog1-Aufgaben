@@ -1,6 +1,6 @@
 package week7.aufgabe2;
 
-public class KilometerToMiles extends ConversionStategy{
+public class KilometerToMiles extends ConversionStrategy{
 
     @Override
     public double convert(double value){
